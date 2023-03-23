@@ -7,19 +7,18 @@
   IgnorableNamespaces="uap rescap">
 
   <Identity
-    Name="ff138fed-e3e8-46d7-8d78-7d2bc37a2cfe"
+    Name="5F1B3688-8EAB-4AB4-9DAB-85DD246C9364"
     Publisher="O=Eppie.App"
     Version="1.0.0.0" />
 
   <Properties>
 	<DisplayName>Eppie.App</DisplayName>
 	<PublisherDisplayName>Eppie.App</PublisherDisplayName>
-	<Logo>Images\StoreLogo.png</Logo>
   </Properties>
 
   <Dependencies>
-    <TargetDeviceFamily Name="Windows.Universal" MinVersion="10.0.18362.0" MaxVersionTested="10.0.19041.0" />
-    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.18362.0" MaxVersionTested="10.0.19041.0" />
+    <TargetDeviceFamily Name="Windows.Universal" MinVersion="10.0.17763.0" MaxVersionTested="10.0.19041.0" />
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.17763.0" MaxVersionTested="10.0.19041.0" />
   </Dependencies>
 
   <Resources>
@@ -32,12 +31,8 @@
       EntryPoint="$targetentrypoint$">
       <uap:VisualElements
         DisplayName="Eppie.App"
-        Description="Eppie.App"
-        BackgroundColor="transparent"
-        Square150x150Logo="Images\Square150x150Logo.png"
-        Square44x44Logo="Images\Square44x44Logo.png">
-        <uap:DefaultTile Wide310x150Logo="Images\Wide310x150Logo.png" />
-        <uap:SplashScreen Image="Images\SplashScreen.png" />
+        Description="Eppie.App">
+        <uap:SplashScreen BackgroundColor="#086AD1"/>
       </uap:VisualElements>
     </Application>
   </Applications>
