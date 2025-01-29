@@ -1,6 +1,6 @@
-#if !WINDOWS_UWP
+#if HAS_UNO
 
-using System;
+using Finebits.Authorization.OAuth2.Abstractions;
 using Finebits.Authorization.OAuth2.Google;
 using Finebits.Authorization.OAuth2.Outlook;
 using Tuvi.OAuth2;
@@ -27,6 +27,11 @@ namespace Tuvi.App.Shared.Authorization
                     ScopeList = OutlookScope
                 }
             };
+        }
+
+        private static IAuthenticationBroker GetAuthenticationBroker()
+        {
+            throw new NotImplementedException();
         }
     }
 }
