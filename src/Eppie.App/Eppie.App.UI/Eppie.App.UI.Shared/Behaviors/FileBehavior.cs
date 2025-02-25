@@ -20,6 +20,7 @@ using Microsoft.UI.Xaml.Controls;
 
 namespace Eppie.App.UI.Behaviors
 {
+    // ToDo: remove it [Eppie-io/Eppie-App#561]
     public class FileBehavior : Behavior<Button>, IFileOperationProvider
     {
         public static readonly DependencyProperty CommandProperty =
