@@ -131,7 +131,7 @@ jobs:
 
           IFS=$IFS_CACHE
 
-      - name: Publish Mac Catalyst
+      - name: Publish
         if: matrix.publish.tool == 'dotnet'
         shell: bash
         run: |
